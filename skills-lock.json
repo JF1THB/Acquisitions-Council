@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "youtube-full": {
+      "source": "artemchuikin/youtube-skills",
+      "commit": "46e4b570f530fcfaa2b5cefc683c76987e846e92",
+      "sourceType": "github",
+      "skillPath": "skills/youtube-full/SKILL.md",
+      "computedHash": "3f081f001cd66b38126cfff843371a0b728f2cf0bf559e5b426e5bd6ef800dc6"
+    }
+  }
+}
